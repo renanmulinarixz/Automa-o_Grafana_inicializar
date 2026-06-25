@@ -31,7 +31,7 @@ wait = WebDriverWait(driver, 15)
 
 try:
     print("Acessando a tela de login do Grafana...")
-    driver.get("http://192.168.10.100:3000/login") 
+    driver.get("seu site grafana") 
 
     print("Digitando as credenciais do seu usuário...")
     wait.until(EC.element_to_be_clickable((By.NAME, "user"))).send_keys(USUARIO)
@@ -43,7 +43,7 @@ try:
     time.sleep(3) 
 
     print("Redirecionando para o seu Dashboard de Disponibilidade...")
-    url_dashboard = "http://192.168.10.100:3000/playlists"
+    url_dashboard = "seu site grafana/playlists"
     
     driver.get(url_dashboard)
     
